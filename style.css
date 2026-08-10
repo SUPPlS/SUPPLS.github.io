@@ -624,6 +624,19 @@ nav a:hover {
     margin: 10px 0;
 }
 
+@media (max-width: 1600px) {
+
+    .project-nav {
+        position: static;
+        width: auto;
+        margin: 25px auto 10px;
+        max-width: 250px;
+        padding: 10px 15px;
+        box-sizing: border-box;
+    }
+
+}
+
 .nav-category {
 
     color: var(--accent);
@@ -700,6 +713,15 @@ nav a:hover {
 
 .contact-heading {
     margin-bottom: 40px;
+}
+
+@media (max-width: 1000px) {
+
+    .contact-container {
+        justify-content: flex-start;
+        padding-top: 30px;
+    }
+
 }
 
 footer {
