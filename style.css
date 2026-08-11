@@ -156,22 +156,6 @@ nav a:hover {
     text-shadow: 0 0 2px var(--shadows);
 }
 
-.gold-divider {
-    border: none;
-    height: 1px;
-    margin: 30px 30px;
-
-    background: linear-gradient(
-        to right,
-        transparent 0%,
-        var(--gold) 1%,
-        var(--gold) 99%,
-        transparent 100%
-    );
-
-    box-shadow: 0 0 2px rgba(204, 173, 92, 0.5);
-}
-
 .hero-border {
     width: 210px;
     height: 210px;
@@ -628,11 +612,15 @@ nav a:hover {
 
     .project-nav {
         position: static;
-        width: auto;
+        width: 90%;
+        max-width: 700px;
         margin: 25px auto 10px;
-        max-width: 250px;
         padding: 10px 15px;
         box-sizing: border-box;
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
     }
 
 }
@@ -679,7 +667,35 @@ nav a:hover {
 }
 
 .contact-email {
-    gap: 0px;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-bottom: 40px;
+}
+
+.contact-email::after {
+    content: "";
+
+    position: absolute;
+
+    left: -100px;
+    right: -100px;
+    bottom: 0;
+
+    height: 1px;
+
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        var(--gold) 1%,
+        var(--gold) 99%,
+        transparent 100%
+    );
+
+    box-shadow: 0 0 2px rgba(204, 173, 92, 0.5);
 }
 
 .contact-socials {
@@ -702,16 +718,8 @@ nav a:hover {
     height: 125px;
 }
 
-.contact-divider {
-    width: 450px;
-    height: 2px;
-
-    background: var(--gold);
-
-    margin: 40px auto;
-}
-
 .contact-heading {
+    margin-top: 40px;
     margin-bottom: 40px;
 }
 
