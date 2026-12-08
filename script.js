@@ -39,6 +39,22 @@ const projects = {
         "assets/images/projects/chair/tuoli.png"
     ],
 
+    chair2: [
+        "assets/images/projects/chair2/1.jpeg",
+        "assets/images/projects/chair2/2.jpeg",
+        "assets/images/projects/chair2/3.jpeg",
+        "assets/images/projects/chair2/4.jpeg",
+        "assets/images/projects/chair2/5.jpeg",
+        "assets/images/projects/chair2/6.jpeg",
+        "assets/images/projects/chair2/7.jpeg",
+        "assets/images/projects/chair2/8.jpeg",
+        "assets/images/projects/chair2/9.jpeg",
+        "assets/images/projects/chair2/10.jpeg",
+        "assets/images/projects/chair2/11.jpeg",
+        "assets/images/projects/chair2/12.jpeg"
+
+    ],
+
     table: [
         "assets/images/projects/table/poyta1.jpg",
         "assets/images/projects/table/poyta2.jpg",
