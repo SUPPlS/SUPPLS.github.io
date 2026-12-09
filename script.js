@@ -125,6 +125,22 @@ const projects = {
         "assets/images/projects/fan/fan13.mp4"
     ],
 
+    linux: [
+        "assets/images/projects/linux/1.jpeg",
+        "assets/images/projects/linux/2.jpeg",
+        "assets/images/projects/linux/3.jpeg",
+        "assets/images/projects/linux/4.jpeg",
+        "assets/images/projects/linux/5.jpeg",
+        "assets/images/projects/linux/6.jpeg",
+        "assets/images/projects/linux/7.jpeg",
+        "assets/images/projects/linux/8.jpeg",
+        "assets/images/projects/linux/9.jpeg",
+        "assets/images/projects/linux/10.jpeg",
+        "assets/images/projects/linux/11.jpeg",
+        "assets/images/projects/linux/12.jpeg",
+        "assets/images/projects/linux/13.jpeg"
+    ],
+
     table2: [
         "assets/images/projects/table2/table1.jpeg",
         "assets/images/projects/table2/table2.jpeg",
