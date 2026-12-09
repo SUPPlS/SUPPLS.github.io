@@ -125,7 +125,7 @@ nav ul {
 
     list-style: none;
     margin: 0;
-    padding: 5px 0;
+    padding: 20px 0;
 }
 
 nav a {
@@ -144,6 +144,7 @@ nav a {
     font-size: 20px;
     padding: 10px 20px;
     
+    
     display: inline-block;
     transition:
     color .2s ease,
@@ -155,6 +156,24 @@ nav a:hover {
     transform: translateY(-2px) scale(1.05);
     text-shadow: 0 0 2px var(--shadows);
 }
+.new {
+    color: var(--gold);
+    font-size: 0.8em;
+    font-weight: bold;
+    margin-left: 5px;
+    vertical-align: super;
+    letter-spacing: 1px;
+}
+    .new::before {
+    content: "[";
+    margin-right: 2px;
+}
+
+    .new::after {
+    content: "]";
+    margin-left: 2px;
+}
+
 
 .hero-border {
     width: 210px;
