@@ -185,7 +185,7 @@ const projects = {
     ],
 
     akku: [
-        "assets/images/projects/akku/akku1.jpeg",
+        "assets/images/projects/akku/akku1.jpg",
         "assets/images/projects/akku/akku2.jpeg",
         "assets/images/projects/akku/akku3.jpeg",
         "assets/images/projects/akku/akku4.jpeg",
